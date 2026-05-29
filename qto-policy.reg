@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+; QTO — Quick Travel Overseas : one-time Brave force-install + OTA auto-update policy.
+; Double-click this file, click Yes to the UAC/admin prompt, then fully quit and
+; reopen Brave. The extension installs itself and from then on auto-updates from
+; the self-hosted update_url whenever a new version is published. It cannot be
+; disabled or nagged because it is policy-managed.
+;
+; Extension ID : lgblbnakhhpmpacfbdacilkedldlpalg
+; Update URL   : https://jaslr.github.io/qto-dist/updates.xml
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\BraveSoftware\Brave-Browser\ExtensionInstallForcelist]
+"1"="lgblbnakhhpmpacfbdacilkedldlpalg;https://jaslr.github.io/qto-dist/updates.xml"
